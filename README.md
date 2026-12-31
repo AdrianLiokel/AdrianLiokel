@@ -1,5 +1,10 @@
-## Hi there 👋
+## Hello there 👋
 
+I'm a C and C++ programmer with 5+ years of experience in game development and a degree in Game Design. Recently worked as a programmer and CEO at Skellyboy Studios AS, where I have developed gameplay systems, debugged
+software, and worked on a range of technical and development challenges.
+I am now looking to transfer my C/C++ and software development experience
+into a professional role outside the game industry and continue developing my
+skills.
 <!--
 **AdrianLiokel/AdrianLiokel** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
